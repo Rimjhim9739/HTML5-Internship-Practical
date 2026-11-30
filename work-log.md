@@ -132,7 +132,7 @@ Applied mobile-first CSS to my HTML5 Learning Hub project using:
 
 ### 5. Conclusion
 This research helped me understand how responsive design improves usability across different devices. I learned to create flexible layouts, use appropriate breakpoints, and follow accessibility practices while developing frontend websites.
-# Week 1 – Day 5: Git Workflow and Version Control
+# Week 1 ï¿½ Day 5: Git Workflow and Version Control
 
 **Date:** 28 November 2026
 
@@ -154,16 +154,16 @@ Master Git branching, committing, interactive rebasing, merge conflict resolutio
 
 ### 3. Git Commands Practised
 
-- git branch – List local branches.
-- git switch -c – Create and switch to a new branch.
-- git stash push -u – Temporarily save tracked and untracked changes.
-- git stash pop – Restore saved changes.
-- git rebase -i HEAD~3 – Perform interactive rebase.
-- git merge – Merge branches.
-- git add – Stage resolved changes.
-- git commit – Save changes.
-- git branch -D – Delete temporary branches.
-- git log --oneline --graph – Visualise commit history.
+- git branch ï¿½ List local branches.
+- git switch -c ï¿½ Create and switch to a new branch.
+- git stash push -u ï¿½ Temporarily save tracked and untracked changes.
+- git stash pop ï¿½ Restore saved changes.
+- git rebase -i HEAD~3 ï¿½ Perform interactive rebase.
+- git merge ï¿½ Merge branches.
+- git add ï¿½ Stage resolved changes.
+- git commit ï¿½ Save changes.
+- git branch -D ï¿½ Delete temporary branches.
+- git log --oneline --graph ï¿½ Visualise commit history.
 
 ### 4. Learning Outcomes
 
@@ -181,7 +181,7 @@ This practical helped me understand professional Git workflows. I gained hands-o
 **Practical Status:** Completed
 
 
-### 6. CIA Research – Git Flow Branching Strategy
+### 6. CIA Research ï¿½ Git Flow Branching Strategy
 
 **Question:** What is the Git Flow branching strategy and when should a team adopt it?
 
@@ -209,14 +209,14 @@ This practical helped me understand professional Git workflows. I gained hands-o
 I learned how Git Flow organises development through different branches and how teams can choose a branching strategy based on their release process and project requirements.
 
 
-### 7. CIA Research – Strong GitHub Profile for Full-Stack Developers
+### 7. CIA Research ï¿½ Strong GitHub Profile for Full-Stack Developers
 
 **Question:** What does a strong GitHub profile look like for a full-stack developer?
 
 **Key Insights:**
 
 - Maintain a professional GitHub profile README.
-- Showcase 2–3 polished full-stack projects.
+- Showcase 2ï¿½3 polished full-stack projects.
 - Write meaningful commit messages.
 - Maintain consistent coding activity.
 - Add clear README files with setup instructions, screenshots and technology details.
@@ -229,3 +229,46 @@ I learned how Git Flow organises development through different branches and how 
 
 I learned that a strong GitHub profile acts as a technical portfolio. It demonstrates coding skills, project experience, documentation habits and professional development practices.
 
+## Week 2 â€“ Day 1: Advanced CSS Techniques
+
+**Date:** 30 November 2026
+
+### 1. Learning Objectives
+Learn and implement advanced CSS techniques used in modern production websites.
+
+### 2. Practical Implementation
+- Implemented CSS custom properties for light and dark themes.
+- Created a working theme switcher using JavaScript.
+- Added an animated CSS spinner and progress bar.
+- Used `::before` and `::after` pseudo-elements for decorative elements.
+- Implemented smooth scrolling and sticky navigation.
+- Tested all features in the browser.
+
+### 3. Technologies Used
+- HTML5
+- Advanced CSS3
+- CSS Custom Properties
+- JavaScript
+- Git and GitHub
+
+### 4. CIA Research â€“ Key Findings
+Researched advanced CSS techniques used by senior front-end developers in production.
+
+Key learnings:
+- CSS Grid and Flexbox for responsive layouts.
+- Container Queries for component-level responsiveness.
+- CSS Variables for reusable design tokens and theming.
+- Animations and transitions for interactive interfaces.
+- Logical Properties for internationalized layouts.
+- Aspect Ratio for consistent media layouts.
+- CSS Modules and utility-first frameworks for maintainable styling.
+- Performance optimization using transforms, opacity, and reduced-motion preferences.
+
+### 5. Challenges and Learning
+Learned how CSS variables can simplify theme management and how pseudo-elements can add decorative content without extra HTML. Also understood the importance of accessibility and performance in production CSS.
+
+### 6. GitHub Submission
+- **Branch:** `feature/week-2-day-1`
+- **Commit:** `9d6ac2b`
+- **Commit Message:** `feat: css-advanced week-2-day-1 complete`
+- **Pull Request:** Created for Week 2 Day 1 Advanced CSS work.
