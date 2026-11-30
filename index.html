@@ -1,42 +1,51 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>HTML5 Learning Hub | Web Development</title>
+    <title>Advanced CSS | HTML5 Learning Hub</title>
 
-    <meta name="description" content="Learn HTML5, CSS Flexbox, Grid and modern web development.">
-    <meta name="keywords" content="HTML5, CSS, Flexbox, Grid, Web Development">
-    <meta name="author" content="Your Name">
+    <meta name="description" content="Explore advanced CSS including themes, animations, pseudo-elements and sticky navigation.">
 
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="advanced_styles.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header class="header">
+    <header class="header" id="home">
         <h1>HTML5 Learning Hub</h1>
         <p>Learn Modern Web Development</p>
     </header>
 
-    <!-- NAVIGATION -->
-    <nav class="navbar" aria-label="Main navigation">
+    <!-- STICKY NAVIGATION -->
+    <nav class="navbar advanced-navbar" aria-label="Main navigation">
+
         <h2 class="logo">Learning Hub</h2>
 
         <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#courses">Courses</a></li>
-            <li><a href="#articles">Articles</a></li>
+            <li><a href="#advanced">Advanced CSS</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
         </ul>
+
+        <button
+            class="theme-btn"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch to dark theme"
+            aria-pressed="false">
+            🌙 Dark Mode
+        </button>
+
     </nav>
 
-    <!-- MAIN CONTENT -->
-    <main id="home">
+    <main>
 
         <!-- HERO SECTION -->
         <section class="hero">
@@ -62,40 +71,129 @@
                 <article class="card">
                     <div class="card-icon">🌐</div>
                     <h3>HTML5</h3>
-
-                    <p>
-                        Learn semantic HTML elements and build
-                        the structure of modern websites.
-                    </p>
-
-                    <a href="#articles">Learn More</a>
+                    <p>Learn semantic HTML elements and build modern websites.</p>
+                    <a href="#advanced">Learn More</a>
                 </article>
 
                 <article class="card">
                     <div class="card-icon">🎨</div>
                     <h3>CSS3</h3>
-
-                    <p>
-                        Master styling, Flexbox, Grid and
-                        responsive web design.
-                    </p>
-
-                    <a href="#articles">Learn More</a>
+                    <p>Master styling, Flexbox, Grid and responsive design.</p>
+                    <a href="#advanced">Learn More</a>
                 </article>
 
                 <article class="card">
                     <div class="card-icon">⚡</div>
                     <h3>JavaScript</h3>
-
-                    <p>
-                        Create interactive websites using
-                        JavaScript and programming concepts.
-                    </p>
-
-                    <a href="#articles">Learn More</a>
+                    <p>Create interactive websites using JavaScript.</p>
+                    <a href="#advanced">Learn More</a>
                 </article>
 
             </div>
+        </section>
+
+        <!-- ADVANCED CSS SECTION -->
+        <section class="advanced-section" id="advanced">
+
+            <h2 class="section-title">Advanced CSS Playground</h2>
+
+            <p class="section-description">
+                Explore advanced CSS features through interactive
+                UI components and animations.
+            </p>
+
+            <!-- THEME SWITCHER -->
+            <article class="advanced-card">
+
+                <h3>1. Dark / Light Theme Switcher</h3>
+
+                <p>
+                    CSS custom properties allow us to define reusable
+                    colors and switch between themes.
+                </p>
+
+                <p class="theme-status" id="themeStatus">
+                    Current Theme: Light
+                </p>
+
+                <button class="theme-btn" id="themeToggle2" type="button">
+                    Switch Theme
+                </button>
+
+            </article>
+
+            <!-- LOADING SPINNER -->
+            <article class="advanced-card">
+
+                <h3>2. CSS Animated Loading Spinner</h3>
+
+                <p>
+                    This spinner uses CSS keyframes and infinite rotation.
+                </p>
+
+                <div class="spinner" role="status" aria-label="Loading"></div>
+
+                <p class="loading-text">Loading...</p>
+
+            </article>
+
+            <!-- PROGRESS BAR -->
+            <article class="advanced-card">
+
+                <h3>3. Animated Progress Bar</h3>
+
+                <p>
+                    CSS animations can visually represent loading
+                    and progress.
+                </p>
+
+                <div
+                    class="progress-container"
+                    role="progressbar"
+                    aria-label="Animated demonstration progress"
+                    aria-valuemin="0"
+                    aria-valuemax="100">
+
+                    <div class="progress-bar"></div>
+
+                </div>
+
+                <p class="progress-label">Progress Animation</p>
+
+            </article>
+
+            <!-- PSEUDO ELEMENTS -->
+            <article class="advanced-card">
+
+                <h3>4. CSS Pseudo-elements</h3>
+
+                <p>
+                    The star in the corner and the decorative line
+                    below this card are created using ::before and ::after.
+                </p>
+
+                <h4 class="decorative-heading">
+                    Hover over this heading!
+                </h4>
+
+            </article>
+
+            <!-- SMOOTH SCROLL -->
+            <article class="advanced-card">
+
+                <h3>5. Smooth Scrolling</h3>
+
+                <p>
+                    CSS scroll-behavior makes navigation between
+                    sections smooth.
+                </p>
+
+                <a href="#about" class="demo-link">
+                    Scroll to About Section ↓
+                </a>
+
+            </article>
+
         </section>
 
         <!-- ARTICLE SECTION -->
@@ -108,48 +206,26 @@
                 the structure and purpose of webpage content.
             </p>
 
-            <section>
-                <h3>Benefits of Semantic HTML</h3>
-
-                <ul>
-                    <li>Improves website accessibility</li>
-                    <li>Helps search engines understand content</li>
-                    <li>Makes code easier to maintain</li>
-                    <li>Provides meaningful page structure</li>
-                </ul>
-            </section>
-
-        </article>
-
-        <!-- ASIDE SECTION -->
-        <aside class="related">
-
-            <h2>Related Topics</h2>
+            <h3>Benefits of Semantic HTML</h3>
 
             <ul>
-                <li>
-                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
-                        HTML Documentation
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.w3.org/WAI/">
-                        Web Accessibility
-                    </a>
-                </li>
+                <li>Improves website accessibility</li>
+                <li>Helps search engines understand content</li>
+                <li>Makes code easier to maintain</li>
+                <li>Provides meaningful page structure</li>
             </ul>
 
-        </aside>
+        </article>
 
         <!-- ABOUT SECTION -->
         <section class="about" id="about">
 
-            <h2>About This Page</h2>
+            <h2>About This Project</h2>
 
             <p>
-                This webpage demonstrates semantic HTML5,
-                CSS Flexbox, CSS Grid and responsive design.
+                This project demonstrates advanced CSS concepts,
+                custom properties, animations, pseudo-elements,
+                sticky navigation and smooth scrolling.
             </p>
 
         </section>
@@ -159,11 +235,13 @@
     <!-- FOOTER -->
     <footer id="contact">
 
-        <p>&copy; 2026 HTML5 Learning Hub. All rights reserved.</p>
+        <p>© 2026 HTML5 Learning Hub. All rights reserved.</p>
 
-        <p>Week 1 Day 4 - Responsive Design Practical</p>
+        <p>Week 2 Day 1 - Advanced CSS Practical</p>
 
     </footer>
+
+    <script src="advanced.js"></script>
 
 </body>
 </html>
