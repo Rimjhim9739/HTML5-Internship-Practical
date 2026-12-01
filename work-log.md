@@ -272,3 +272,32 @@ Learned how CSS variables can simplify theme management and how pseudo-elements 
 - **Commit:** `9d6ac2b`
 - **Commit Message:** `feat: css-advanced week-2-day-1 complete`
 - **Pull Request:** Created for Week 2 Day 1 Advanced CSS work.
+## Week 2 – Day 2: Responsive Design
+**Date:** 1 December 2026
+
+### Learning Objectives
+Understand responsive web design and implement mobile-first layouts using CSS Grid and Flexbox.
+
+### Practical Implementation
+- Created a responsive landing page with Hero, Features, Testimonials, and Footer sections.
+- Implemented mobile-first CSS styling.
+- Used Flexbox for responsive navigation.
+- Used CSS Grid for feature cards.
+- Added media queries for 320px, 768px, 1024px, and 1440px breakpoints.
+- Tested the layout using browser developer tools.
+- Captured mobile, tablet, and desktop screenshots.
+
+### Tools and Technologies
+HTML5, CSS3, CSS Grid, Flexbox, Media Queries, Chrome DevTools, VS Code, Git, and GitHub.
+
+### Challenges / Blockers
+The CIA platform was temporarily unavailable during the research session. The responsive layout was tested and screenshots were documented in the README.
+
+### Research Topic
+Difference between Responsive Design and Adaptive Design in 2025.
+
+### Key Learnings
+- Responsive design uses fluid layouts that adjust continuously to different screen sizes.
+- Adaptive design uses predefined layouts for specific screen sizes or device categories.
+- Mobile-first development improves usability on smaller screens.
+- Media queries help create layouts for different viewport widths.
