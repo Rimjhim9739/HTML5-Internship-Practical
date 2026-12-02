@@ -225,6 +225,7 @@ I learned how Git Flow organises development through different branches and how 
 - Maintain a clean project structure and appropriate .gitignore files.
 - Include live project demos and portfolio links.
 
+
 **Learning Outcome:**
 
 I learned that a strong GitHub profile acts as a technical portfolio. It demonstrates coding skills, project experience, documentation habits and professional development practices.
@@ -301,3 +302,30 @@ Difference between Responsive Design and Adaptive Design in 2025.
 - Adaptive design uses predefined layouts for specific screen sizes or device categories.
 - Mobile-first development improves usability on smaller screens.
 - Media queries help create layouts for different viewport widths.
+
+
+
+## Week 2 — Day 3: JavaScript Fundamentals
+
+### CIA Research — Event Loop and Asynchronous Programming
+
+CIA was temporarily unavailable, so the topic was independently
+researched and documented.
+
+**Topics Covered:**
+- JavaScript Event Loop
+- Call Stack and Web APIs
+- Callback Queue and Microtask Queue
+- Promise-based asynchronous programming
+- async/await and error handling
+
+**Key Learning:**
+The JavaScript Event Loop coordinates synchronous and asynchronous
+operations. Promise callbacks are processed through the Microtask
+Queue before timer callbacks in the Task Queue.
+
+**Practical Application:**
+Implemented Promises, async/await, fetch API integration,
+and try/catch error handling in js_fundamentals.js.
+
+**CIA Status:** Temporarily unavailable; independent research completed.
