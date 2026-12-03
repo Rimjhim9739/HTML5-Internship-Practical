@@ -329,3 +329,15 @@ Implemented Promises, async/await, fetch API integration,
 and try/catch error handling in js_fundamentals.js.
 
 **CIA Status:** Temporarily unavailable; independent research completed.
+
+
+### CIA Session – Week 2 Day 4
+
+**Status:** CIA unavailable.
+
+The CIA platform was unavailable during the session, so the AI learning query and Career tab exploration could not be completed.
+
+**Planned query:**
+"What is event delegation and why is it better than adding listeners to each element?"
+
+**Action:** Pending until CIA becomes available.
