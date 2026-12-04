@@ -3,7 +3,7 @@ name: Deploy Expense Tracker
 on:
   push:
     branches:
-      - feature/week-2-day-5
+      - main
     paths:
       - 'expense-tracker/**'
       - '.github/workflows/deploy.yml'
