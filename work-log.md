@@ -341,3 +341,38 @@ The CIA platform was unavailable during the session, so the AI learning query an
 "What is event delegation and why is it better than adding listeners to each element?"
 
 **Action:** Pending until CIA becomes available.
+
+
+## Week 2 – Day 5: Frontend Mini Project
+
+### Project: Expense Tracker
+
+**Description:** Built a responsive Expense Tracker using HTML, CSS, and JavaScript.
+
+### Features
+- Add income and expense transactions.
+- Calculate total balance, income, and expenses.
+- Delete transactions.
+- Store transaction data using localStorage.
+- Responsive desktop and mobile design.
+
+### Technologies Used
+- HTML5
+- CSS3
+- JavaScript (ES6)
+- localStorage
+
+### GitHub
+- Branch: feature/week-2-day-5
+- Pull Request: https://github.com/Rimjhim9739/HTML5-Internship-Practical/pull/10
+- Commit: 548923c
+
+### Deployment
+GitHub Pages deployment is pending PR approval and merge.
+
+### Learning Outcomes
+- Practiced DOM manipulation and event handling.
+- Used arrays and array methods.
+- Implemented localStorage.
+- Practiced responsive web design.
+- Followed Git feature-branch and pull-request workflow.
