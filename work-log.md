@@ -109,3 +109,57 @@
 - Learned how to pass data from controllers to views using compact().
 - Practised form submission and server-side validation.
 - Understood basic Laravel project structure and Git ignore rules.
+
+CIA Platform Status: The AI feature was temporarily unavailable during the work session. I completed the assigned Laravel MVC Task Management CRUD implementation, tested all CRUD operations, and pushed the changes to GitHub through a feature branch. The Pull Request has been created. CIA work-log submission is pending platform availability.
+---
+
+## Week 3 – Day 3: Laravel MVC Task Management CRUD
+**Date:** 9 December 2026
+
+### Work Completed
+- Implemented Task Management using Laravel MVC architecture.
+- Created TaskController with all CRUD operations.
+- Created Task and Category models.
+- Established the relationship between Tasks and Categories.
+- Created database migrations for tasks and categories.
+- Developed reusable Blade views for task management.
+- Implemented Laravel resource routes.
+- Added task validation and category selection.
+
+### Technologies Used
+- PHP
+- Laravel 13
+- SQLite
+- Blade Templates
+- HTML5
+- CSS3
+
+### Testing
+- Successfully tested Create, Read, Update and Delete operations.
+- Verified all 7 task routes using php artisan route:list.
+- Verified all 6 database migrations using php artisan migrate:status.
+- Tested task creation, editing, viewing and deletion in the browser.
+
+### CIA Learning
+**Planned activity:** Explore Laravel MVC architecture and CRUD implementation.
+
+**Action:** CIA AI feature temporarily unavailable. Independent implementation and testing completed. CIA submission pending platform availability.
+
+### GitHub
+- Branch: feature/week-3-day-3
+- Deliverable: laravel_basics/
+- Commit: de3b1c6
+- Commit Message: Complete Laravel MVC task management CRUD
+- Pull Request: Created and awaiting review.
+
+### Learning Outcomes
+- Understood Laravel MVC architecture.
+- Learned to implement resource controllers.
+- Practised database migrations and Eloquent relationships.
+- Learned to build reusable Blade templates.
+- Implemented complete CRUD functionality.
+- Practised Git branching, committing and pushing changes.
+
+### Platform Status
+CIA AI was temporarily unavailable. Development work, testing, GitHub commit and Pull Request creation were completed. CIA task update is pending platform availability.
+
