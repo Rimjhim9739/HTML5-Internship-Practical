@@ -56,3 +56,51 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+## Database Integration – Week 3 Day 4
+
+### Implemented Features
+
+- Created Posts and Comments database tables using Laravel migrations.
+- Added a foreign key relationship between comments and posts.
+- Implemented Eloquent `hasMany()` and `belongsTo()` relationships.
+- Created PostFactory and CommentFactory for fake data generation.
+- Added PostCommentSeeder to generate sample records.
+- Seeded 10 posts and 10 comments (20 records total).
+- Tested Eloquent queries using `where()`, `orderBy()`, `with()`, and `withCount()`.
+
+### Database Structure
+
+**Posts**
+- id
+- title
+- body
+- timestamps
+
+**Comments**
+- id
+- post_id (foreign key referencing posts)
+- author
+- body
+- timestamps
+
+### Eloquent Relationships
+
+- A Post has many Comments.
+- A Comment belongs to a Post.
+
+### Verification
+
+- Posts: 10
+- Comments: 10
+- Total sample records: 20
+- Database migrations and Eloquent relationship queries verified successfully.
+
+### Run the Seeder
+
+```bash
+php artisan db:seed --class=PostCommentSeeder
+
+Then:
+
+```powershell

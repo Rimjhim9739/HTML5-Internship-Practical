@@ -163,3 +163,43 @@ CIA Platform Status: The AI feature was temporarily unavailable during the work 
 ### Platform Status
 CIA AI was temporarily unavailable. Development work, testing, GitHub commit and Pull Request creation were completed. CIA task update is pending platform availability.
 
+
+## Week 3 – Day 4: Database Integration
+
+### Tasks Completed
+- Created Posts and Comments tables using Laravel migrations.
+- Added a foreign key connecting comments to posts.
+- Implemented Eloquent hasMany() and belongsTo() relationships.
+- Created PostFactory and CommentFactory.
+- Implemented PostCommentSeeder for sample data generation.
+- Generated and verified 10 posts and 10 comments.
+- Tested Eloquent queries using where(), orderBy(), with() and withCount().
+
+### Technologies Used
+- PHP
+- Laravel 13
+- SQLite
+- Eloquent ORM
+- Laravel Factories and Seeders
+
+### Testing
+- Verified database migrations.
+- Verified 20 sample records (10 posts and 10 comments).
+- Tested Post and Comment relationships.
+- Successfully tested Eloquent filtering, sorting and eager loading.
+
+### CIA Learning
+**Planned activity:** Learn Laravel database integration, Eloquent relationships, factories, seeders and queries.
+
+**Action:** CIA AI feature temporarily unavailable. Independent implementation and testing completed. CIA submission pending platform availability.
+
+### Learning Outcomes
+- Understood Laravel database migrations.
+- Learned one-to-many Eloquent relationships.
+- Practised generating sample data with factories and seeders.
+- Learned Eloquent filtering, sorting and eager loading.
+- Improved understanding of database integration.
+
+### Platform Status
+CIA AI was temporarily unavailable. Development work and testing were completed. CIA task update is pending platform availability.
+
