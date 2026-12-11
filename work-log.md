@@ -203,3 +203,37 @@ CIA AI was temporarily unavailable. Development work, testing, GitHub commit and
 ### Platform Status
 CIA AI chatbot learning activity completed. Development, implementation, and testing were also completed.
 
+## Day 5 — Friday
+**Week 3 — Day 5: Laravel CRUD Application**  
+**Date:** 11 December 2026
+
+### What did you work on today?
+- Developed a complete Laravel Blog CRUD application with Create, Read, Update, and Delete functionality.
+- Implemented resource routes and PostController methods.
+- Created Form Request validation for storing and updating posts.
+- Added required, minimum, maximum, and unique validation rules.
+- Displayed validation errors using Blade `@error` directives.
+- Implemented pagination using Laravel's `paginate()` method.
+- Added CSRF protection to forms.
+- Created Blade views for listing, creating, viewing, editing, and deleting posts.
+- Captured application screenshots and updated the README with setup instructions and project documentation.
+- Completed the CIA AI learning activity on security best practices for Laravel CRUD applications.
+
+### Tools / Technologies Used
+PHP, Laravel 13, SQLite, Blade, Eloquent ORM, HTML, CSS, VS Code, PowerShell, Git, GitHub, CIA AI
+
+### Challenges / Blockers
+- Resolved Blade template formatting and PHP file syntax issues.
+- Fixed application loading issues and verified CRUD operations.
+- Tested form validation, including required fields, minimum and maximum lengths, and duplicate titles.
+- No outstanding blockers.
+
+### Testing & GitHub
+- Successfully tested Create, Read, Update, and Delete operations.
+- Verified form validation and pagination.
+- Ran `php artisan test` successfully (2 tests passed).
+- Committed and pushed changes to `feature/week-3-day-5`.
+- Created a Pull Request and updated it with the final README security notes.
+
+### CIA Learning Activity
+Studied CSRF protection, input validation, SQL injection prevention, authentication, authorization, password security, database security, and XSS prevention.
