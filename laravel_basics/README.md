@@ -1,72 +1,33 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Laravel Basics – Full Stack Development Internship
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A Laravel application developed as part of the Full Stack Development Internship at Cynaris.
 
-## About Laravel
+## Project Overview
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+This project demonstrates Laravel fundamentals, database integration, MVC architecture, Eloquent ORM, and a complete Blog CRUD application.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Technologies Used
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- PHP 8.5
+- Laravel 13
+- SQLite
+- Blade Templates
+- Eloquent ORM
+- HTML5 and CSS3
+- Git and GitHub
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
-```
-
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-## Database Integration � Week 3 Day 4
+## Week 3 – Day 4: Database Integration
 
 ### Implemented Features
 
 - Created Posts and Comments database tables using Laravel migrations.
 - Added a foreign key relationship between comments and posts.
 - Implemented Eloquent `hasMany()` and `belongsTo()` relationships.
-- Created PostFactory and CommentFactory for fake data generation.
+- Created PostFactory and CommentFactory.
 - Added PostCommentSeeder to generate sample records.
-- Seeded 10 posts and 10 comments (20 records total).
+- Seeded 10 posts and 10 comments.
 - Tested Eloquent queries using `where()`, `orderBy()`, `with()`, and `withCount()`.
 
 ### Database Structure
@@ -79,28 +40,79 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 
 **Comments**
 - id
-- post_id (foreign key referencing posts)
+- post_id
 - author
 - body
 - timestamps
-
-### Eloquent Relationships
-
-- A Post has many Comments.
-- A Comment belongs to a Post.
 
 ### Verification
 
 - Posts: 10
 - Comments: 10
 - Total sample records: 20
-- Database migrations and Eloquent relationship queries verified successfully.
+- Database migrations and Eloquent relationships verified successfully.
 
-### Run the Seeder
+---
+
+## Week 3 – Day 5: Laravel CRUD Application
+
+### Implemented Features
+
+- Created a complete Blog CRUD application.
+- Implemented Create, Read, Update, and Delete operations for blog posts.
+- Used Laravel resource routes and PostController.
+- Created Blade views for listing, creating, viewing, and editing posts.
+- Implemented Form Request validation using StorePostRequest and UpdatePostRequest.
+- Added required, minimum length, maximum length, and unique title validation.
+- Displayed validation messages using Blade `@error` directives.
+- Implemented pagination using `paginate(5)`.
+- Added CSRF protection using `@csrf`.
+- Used method spoofing with `@method('PUT')` and `@method('DELETE')`.
+
+### Validation Rules
+
+| Field | Validation |
+|---|---|
+| Title | Required, string, min 3, max 255, unique |
+| Body | Required, string, min 10, max 10000 |
+
+### Testing and Verification
+
+- Create, Read, Update, and Delete operations tested successfully.
+- Required field validation passed.
+- Minimum character validation passed.
+- Maximum character validation passed.
+- Duplicate title validation passed.
+- Valid post submission passed.
+- Pagination verified successfully.
+
+### Run the Application
 
 ```bash
-php artisan db:seed --class=PostCommentSeeder
+php artisan serve
+```
 
-Then:
+Open `http://127.0.0.1:8000/posts` in your browser.
 
-```powershell
+### Run Tests
+
+```bash
+php artisan test
+```
+
+---
+
+## Project Structure
+
+- `app/Models` – Eloquent models.
+- `app/Http/Controllers` – Application controllers.
+- `app/Http/Requests` – Form Request validation.
+- `database/migrations` – Database migrations.
+- `database/factories` – Model factories.
+- `database/seeders` – Database seeders.
+- `resources/views` – Blade templates.
+- `routes/web.php` – Web application routes.
+
+## License
+
+This project is developed for internship learning and educational purposes.
