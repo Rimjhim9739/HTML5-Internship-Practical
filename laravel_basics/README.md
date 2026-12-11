@@ -116,3 +116,30 @@ php artisan test
 ## License
 
 This project is developed for internship learning and educational purposes.
+## CIA Learning Activity – Laravel Security Best Practices
+
+As part of the Week 3 Day 5 learning activity, I explored security best practices for Laravel CRUD applications.
+
+### Key Learnings
+
+1. **CSRF Protection:** Use `@csrf` in forms to protect against cross-site request forgery.
+2. **Input Validation:** Use Laravel Form Request classes to validate user input on the server.
+3. **SQL Injection Prevention:** Use Eloquent ORM and parameter binding instead of unsafe SQL string concatenation.
+4. **Authentication:** Protect application routes using authentication middleware.
+5. **Authorization:** Use Laravel Policies and Gates to control user permissions.
+6. **Password Security:** Store passwords using secure hashing algorithms such as bcrypt or Argon2.
+7. **Database Security:** Protect against mass assignment using `$fillable` or `$guarded`, and keep database credentials in environment variables.
+8. **XSS Prevention:** Use Blade's escaped output syntax `{{ }}` to prevent unsafe HTML and JavaScript injection.
+
+### Application of Learnings
+
+The CRUD application uses:
+- CSRF tokens in forms.
+- Form Request validation for creating and updating posts.
+- Eloquent ORM for database operations.
+- `$fillable` to protect against mass assignment.
+- Blade escaped output to help prevent XSS.
+
+Authentication, authorization policies, password security, and additional production hardening were explored as further security practices and are not claimed as implemented features.
+
+**Learning Outcome:** Improved understanding of securing Laravel CRUD applications and protecting user input, database operations, and application data.
