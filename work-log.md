@@ -237,3 +237,52 @@ PHP, Laravel 13, SQLite, Blade, Eloquent ORM, HTML, CSS, VS Code, PowerShell, Gi
 
 ### CIA Learning Activity
 Studied CSRF protection, input validation, SQL injection prevention, authentication, authorization, password security, database security, and XSS prevention.
+---
+
+## Week 4 - Day 1: Laravel Authentication
+
+**Date:** 14 December 2026
+
+### Description
+Implemented Laravel authentication using Laravel Breeze. Added user registration, login, logout, email verification, password reset and profile management functionality. Added phone number validation and database migration while preserving the existing application routes and features.
+
+### Tasks Completed
+- Installed and configured Laravel Breeze.
+- Implemented user registration with name, phone number, email and password.
+- Added login and logout functionality.
+- Implemented email verification and password reset.
+- Created protected dashboard and profile routes.
+- Added profile editing, password updating and account deletion.
+- Added phone number validation and database migration.
+- Completed the CIA AI chatbot learning activity.
+
+### Tools Used
+PHP 8.5.13, Laravel 13.45.0, Laravel Breeze 2.4.3, SQLite, Blade, Tailwind CSS 3, Vite 8.4.3, PHPUnit, Composer, npm, VS Code, PowerShell, Git, GitHub, CIA AI
+
+### Challenges / Blockers
+- Integrated Breeze while preserving existing routes and layouts.
+- Added phone number support to the existing User model.
+- Fixed registration test and profile deletion route issues.
+- Resolved frontend dependency configuration.
+- No outstanding blockers.
+
+### Testing
+- All 25 automated tests passed.
+- Vite production build completed successfully.
+- Verified authentication and profile functionality.
+
+### GitHub
+- Branch: `feature/week-4-day-1`
+- Commit: `5eced56`
+- Changes pushed successfully.
+- Pull Request created and submitted for review.
+
+### Learning Outcomes
+- Understood Laravel authentication scaffolding.
+- Learned registration, login and logout workflows.
+- Practised email verification and password reset.
+- Understood authentication middleware and protected routes.
+- Learned profile management and account deletion.
+
+### Status
+Completed. Pull Request submitted and awaiting review.
