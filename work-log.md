@@ -113,7 +113,7 @@
 CIA Platform Status: The AI feature was temporarily unavailable during the work session. I completed the assigned Laravel MVC Task Management CRUD implementation, tested all CRUD operations, and pushed the changes to GitHub through a feature branch. The Pull Request has been created. CIA work-log submission is pending platform availability.
 ---
 
-## Week 3 – Day 3: Laravel MVC Task Management CRUD
+## Week 3 â€“ Day 3: Laravel MVC Task Management CRUD
 **Date:** 9 December 2026
 
 ### Work Completed
@@ -164,7 +164,7 @@ CIA Platform Status: The AI feature was temporarily unavailable during the work 
 CIA AI was temporarily unavailable. Development work, testing, GitHub commit and Pull Request creation were completed. CIA task update is pending platform availability.
 
 
-## Week 3 – Day 4: Database Integration
+## Week 3 â€“ Day 4: Database Integration
 
 ### Tasks Completed
 - Created Posts and Comments tables using Laravel migrations.
@@ -203,8 +203,8 @@ CIA AI was temporarily unavailable. Development work, testing, GitHub commit and
 ### Platform Status
 CIA AI chatbot learning activity completed. Development, implementation, and testing were also completed.
 
-## Day 5 — Friday
-**Week 3 — Day 5: Laravel CRUD Application**  
+## Day 5 â€” Friday
+**Week 3 â€” Day 5: Laravel CRUD Application**
 **Date:** 11 December 2026
 
 ### What did you work on today?
@@ -286,3 +286,45 @@ PHP 8.5.13, Laravel 13.45.0, Laravel Breeze 2.4.3, SQLite, Blade, Tailwind CSS 3
 
 ### Status
 Completed. Pull Request submitted and awaiting review.
+---
+
+## Week 4 - Day 2: API Integration
+
+### Work Completed
+- Created RESTful API endpoints for post management using Laravel API resource routes.
+- Implemented GET, POST, PUT, PATCH and DELETE operations.
+- Created PostResource for structured JSON responses.
+- Added request validation and appropriate HTTP status codes.
+- Integrated Laravel Sanctum token-based authentication.
+- Implemented a protected authenticated-user endpoint.
+- Configured CORS for API routes.
+- Built a frontend using HTML, CSS and JavaScript Fetch API.
+- Integrated frontend post listing, creation, editing and deletion.
+- Documented API endpoints and authentication in the Laravel README.
+
+### Tools Used
+PHP 8.5.13, Laravel 13.46.0, Laravel Sanctum 4.5.0, SQLite, Blade, HTML5, CSS3, JavaScript Fetch API, Composer, PHPUnit, VS Code, PowerShell, Git, GitHub
+
+### Challenges / Blockers
+- Configured Sanctum token authentication.
+- Resolved PHP namespace formatting issues.
+- Configured CORS for API requests.
+- Integrated frontend requests with Laravel API endpoints.
+- No outstanding technical blockers.
+
+### Testing
+- All 25 automated tests passed.
+- Verified API CRUD operations.
+- Verified frontend GET, POST, PUT and DELETE operations.
+- Verified Sanctum token generation and protected route access.
+- Verified API response codes.
+
+### Learning Outcomes
+- Understood REST API architecture and HTTP methods.
+- Learned Laravel API Resources and JSON responses.
+- Practised token-based authentication using Sanctum.
+- Understood CORS configuration and HTTP status codes.
+- Learned frontend-backend integration using JavaScript Fetch API.
+
+### Status
+Technical implementation and testing completed. CIA AI chatbot was unavailable during this session; learning activity remains pending. GitHub submission pending.

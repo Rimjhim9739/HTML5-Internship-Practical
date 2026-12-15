@@ -143,3 +143,49 @@ The CRUD application uses:
 Authentication, authorization policies, password security, and additional production hardening were explored as further security practices and are not claimed as implemented features.
 
 **Learning Outcome:** Improved understanding of securing Laravel CRUD applications and protecting user input, database operations, and application data.
+---
+
+## Week 4 - Day 2: API Integration
+
+### Implemented Features
+- Created Laravel REST API endpoints for posts.
+- Implemented GET, POST, PUT, PATCH, and DELETE operations.
+- Created PostResource for JSON responses.
+- Added request validation.
+- Integrated Laravel Sanctum token authentication.
+- Added protected user endpoint.
+- Configured CORS for API routes.
+- Integrated frontend using JavaScript Fetch API.
+- Implemented frontend post listing, creation, editing, and deletion.
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/posts | List posts |
+| POST | /api/posts | Create post |
+| GET | /api/posts/{post} | View post |
+| PUT/PATCH | /api/posts/{post} | Update post |
+| DELETE | /api/posts/{post} | Delete post |
+| POST | /api/token | Generate authentication token |
+| GET | /api/user | Get authenticated user |
+
+### Authentication
+Sanctum generates bearer tokens through the /api/token endpoint. The protected /api/user endpoint requires an Authorization Bearer token.
+
+### Frontend
+Frontend URL: http://127.0.0.1:8001/api-demo
+
+The frontend uses JavaScript Fetch API to perform CRUD operations.
+
+### CORS
+Configured API CORS settings in config/cors.php. Wildcard origins are currently intended for local development.
+
+### Testing
+- Verified all CRUD API operations.
+- Tested frontend GET, POST, PUT, and DELETE operations.
+- Verified Sanctum token generation and protected route access.
+- Verified HTTP response codes including 200, 201, 401, and 404.
+
+### Learning Outcome
+Learned REST API design, Laravel API resources, Sanctum authentication, CORS configuration, HTTP status codes, and frontend-backend integration.
