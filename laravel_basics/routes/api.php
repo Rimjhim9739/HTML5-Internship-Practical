@@ -1,3 +1,4 @@
+
 <?php
 
 use App\Http\Controllers\Api\PostApiController;
@@ -7,7 +8,13 @@ use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Route;
 
 // Public Post API endpoints
-Route::apiResource('posts', PostApiController::class);
+Route::apiResource('posts', PostApiController::class)->names([
+    'index' => 'api.posts.index',
+    'store' => 'api.posts.store',
+    'show' => 'api.posts.show',
+    'update' => 'api.posts.update',
+    'destroy' => 'api.posts.destroy',
+]);
 
 // Generate Sanctum API token
 Route::post('/token', function (Request $request) {

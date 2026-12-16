@@ -189,3 +189,38 @@ Configured API CORS settings in config/cors.php. Wildcard origins are currently 
 
 ### Learning Outcome
 Learned REST API design, Laravel API resources, Sanctum authentication, CORS configuration, HTTP status codes, and frontend-backend integration.
+
+---
+
+## Week 4 - Day 3: Laravel Deployment
+
+### Production Configuration
+- Created `.env.production.example` with production environment settings.
+- Set `APP_ENV=production` and `APP_DEBUG=false` in the template.
+- Production `APP_KEY`, HTTPS `APP_URL`, and database credentials must be configured on the hosting server.
+- The actual `.env` file must never be committed.
+
+### Deployment Checklist
+1. Upload the Laravel application using FTP or SSH.
+2. Point the domain document root to Laravel's `public` directory.
+3. Configure the production environment and database.
+4. Run database migrations.
+5. Ensure `storage` and `bootstrap/cache` are writable.
+6. Use 755 directory and 644 file permissions where supported.
+7. Enable HTTPS and verify live routes.
+
+### Laravel Optimization
+- `php artisan optimize:clear`
+- `php artisan config:cache`
+- `php artisan route:cache`
+- `php artisan view:cache`
+- `php artisan optimize`
+
+### Verification
+- 50 routes registered successfully.
+- 25 automated tests passed with 61 assertions.
+- Local Laravel optimization completed successfully.
+- Actual hosting deployment and live URL verification remain pending.
+
+### Learning Outcome
+Learned production configuration, Laravel optimization, route caching, deployment structure, file permissions, and shared hosting deployment practices.
