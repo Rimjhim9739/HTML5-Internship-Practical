@@ -113,7 +113,7 @@
 CIA Platform Status: The AI feature was temporarily unavailable during the work session. I completed the assigned Laravel MVC Task Management CRUD implementation, tested all CRUD operations, and pushed the changes to GitHub through a feature branch. The Pull Request has been created. CIA work-log submission is pending platform availability.
 ---
 
-## Week 3 â€“ Day 3: Laravel MVC Task Management CRUD
+## Week 3 Ã¢â‚¬â€œ Day 3: Laravel MVC Task Management CRUD
 **Date:** 9 December 2026
 
 ### Work Completed
@@ -164,7 +164,7 @@ CIA Platform Status: The AI feature was temporarily unavailable during the work 
 CIA AI was temporarily unavailable. Development work, testing, GitHub commit and Pull Request creation were completed. CIA task update is pending platform availability.
 
 
-## Week 3 â€“ Day 4: Database Integration
+## Week 3 Ã¢â‚¬â€œ Day 4: Database Integration
 
 ### Tasks Completed
 - Created Posts and Comments tables using Laravel migrations.
@@ -203,8 +203,8 @@ CIA AI was temporarily unavailable. Development work, testing, GitHub commit and
 ### Platform Status
 CIA AI chatbot learning activity completed. Development, implementation, and testing were also completed.
 
-## Day 5 â€” Friday
-**Week 3 â€” Day 5: Laravel CRUD Application**
+## Day 5 Ã¢â‚¬â€ Friday
+**Week 3 Ã¢â‚¬â€ Day 5: Laravel CRUD Application**
 **Date:** 11 December 2026
 
 ### What did you work on today?
@@ -362,3 +362,33 @@ PHP 8.5.13, Laravel 13.46.0, SQLite, Composer, PHPUnit, VS Code, PowerShell, Git
 
 ### Status
 Local deployment preparation and documentation completed. Actual hosting deployment and live URL verification pending.
+## Week 4 - Day 4: Testing & Debugging
+
+### Tasks Completed
+- Created five PHPUnit feature tests:
+  - Homepage loading
+  - User registration
+  - User login
+  - Post creation
+  - Post deletion
+- Installed Laravel Debugbar using Composer.
+- Profiled homepage performance and recorded query count, memory usage, and response time.
+- Practised debugging using `dump()`, `dd()`, and Laravel logging.
+- Verified application logs in `storage/logs/laravel.log`.
+- Identified and fixed an application key configuration issue.
+- Created `debug_log.md` documenting debugging activities.
+
+### Testing Results
+- Command: `php artisan test`
+- Result: 30 tests passed (73 assertions).
+
+### GitHub
+- Branch: `feature/week-4-day-4`
+- Commit: `e7bff90`
+- Changes pushed successfully.
+- Pull Request created.
+
+### CIA Learning Activity
+- Topic: Test-Driven Development (TDD) in Laravel.
+- CIA response and key learning points: To be added after completing the CIA activity.
+- Career tab search: Testing & Debugging (pending).
