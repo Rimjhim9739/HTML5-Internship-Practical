@@ -224,3 +224,55 @@ Learned REST API design, Laravel API resources, Sanctum authentication, CORS con
 
 ### Learning Outcome
 Learned production configuration, Laravel optimization, route caching, deployment structure, file permissions, and shared hosting deployment practices.
+---
+
+## Week 4 - Day 5: Full Stack Capstone
+
+### Project Overview
+Laravel Basics is a full-stack web application demonstrating backend development, frontend integration, database management, authentication, and REST API functionality.
+
+### Technology Stack
+- PHP 8.5
+- Laravel 13
+- SQLite
+- HTML5 and CSS3
+- Blade Templates
+- Alpine.js
+- JavaScript Fetch API
+- Laravel Sanctum
+- Vite
+- PHPUnit
+
+### Key Features
+- User registration and authentication.
+- Complete post CRUD operations.
+- Form validation and error handling.
+- One-to-many Post and Comment relationship.
+- REST API with CRUD endpoints.
+- Sanctum API token authentication.
+- Protected API routes.
+- Responsive mobile navigation using Alpine.js.
+- Responsive CSS media queries.
+
+### Testing
+- Five feature tests covering homepage, registration, login, post creation, and post deletion.
+- Full automated test suite: 30 tests passed.
+- Vite production build completed successfully.
+
+### Responsive Design
+- Mobile hamburger navigation.
+- Expandable navigation links.
+- Desktop and mobile layout support.
+- Verified using browser device emulation.
+
+### Project Verification
+- Laravel application runs locally.
+- REST API routes registered.
+- Database relationships implemented.
+- Production frontend assets built successfully.
+
+### Deployment
+Live deployment URL: Pending verification.
+
+### Learning Outcome
+Applied full-stack development concepts through Laravel authentication, CRUD operations, Eloquent relationships, REST API development, automated testing, and responsive frontend implementation.

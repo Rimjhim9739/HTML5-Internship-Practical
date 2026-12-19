@@ -180,3 +180,41 @@ footer {
         padding: 40px 18px;
     }
 }
+/* Responsive mobile navigation */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    color: #f5c982;
+    border: 1px solid #f5c982;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        padding-top: 12px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links a {
+        padding: 8px 0;
+    }
+}
