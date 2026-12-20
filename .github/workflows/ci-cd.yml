@@ -28,6 +28,17 @@ jobs:
         working-directory: laravel_basics
         run: composer install --prefer-dist --no-progress
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build frontend assets
+        working-directory: laravel_basics
+        run: |
+          npm ci
+          npm run build
+
       - name: Configure Laravel
         working-directory: laravel_basics
         run: |
