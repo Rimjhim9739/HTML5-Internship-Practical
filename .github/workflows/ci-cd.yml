@@ -1,0 +1,86 @@
+name: Laravel CI/CD
+
+on:
+  push:
+    branches:
+      - main
+      - feature/week-4-day-6
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    name: Run Laravel Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          extensions: mbstring, pdo_sqlite, zip
+          coverage: none
+
+      - name: Install Composer dependencies
+        working-directory: laravel_basics
+        run: composer install --prefer-dist --no-progress
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install frontend dependencies
+        working-directory: laravel_basics
+        run: npm ci
+
+      - name: Build frontend assets
+        working-directory: laravel_basics
+        run: npm run build
+
+      - name: Configure Laravel environment
+        working-directory: laravel_basics
+        run: |
+          cp .env.example .env
+          touch database/database.sqlite
+          php artisan key:generate
+        env:
+          DB_CONNECTION: sqlite
+          DB_DATABASE: database/database.sqlite
+
+      - name: Run Laravel tests
+        working-directory: laravel_basics
+        run: php artisan test
+        env:
+          DB_CONNECTION: sqlite
+          DB_DATABASE: database/database.sqlite
+
+  build:
+    name: Build and Push Docker Image
+    needs: test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Login to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
+
+      - name: Build and push Docker image
+        uses: docker/build-push-action@v6
+        with:
+          context: ./laravel_basics
+          file: ./laravel_basics/Dockerfile
+          push: true
+          tags: rimjhiimm/laravel-internship:latest
