@@ -426,3 +426,25 @@ The capstone README demonstrates practical full-stack Laravel development skills
 - **Status:** Successfully deployed and accessible.
 - **Verification:** Homepage, navigation, responsive layout, and CSS styling verified on the live deployment.
 
+## Week 4 – Day 6: CI/CD with GitHub Actions & Docker
+
+### Work Description
+- Created a multi-stage Dockerfile using Node.js 22 and PHP 8.4.
+- Configured Docker Compose with PostgreSQL.
+- Added PostgreSQL support to the Laravel application.
+- Implemented GitHub Actions for automated testing.
+- Configured automatic Docker image building and publishing.
+- Added Docker Hub credentials using GitHub repository secrets.
+- Successfully deployed the Dockerized application on Render.
+- Verified the live application.
+
+### Submission Links
+
+1. **GitHub Repository:** https://github.com/Rimjhim9739/HTML5-Internship-Practical
+2. **GitHub Actions:** https://github.com/Rimjhim9739/HTML5-Internship-Practical/actions
+3. **Docker Hub:** https://hub.docker.com/r/rimjhiimm/laravel-internship
+4. **Pull Requests:** https://github.com/Rimjhim9739/HTML5-Internship-Practical/pulls
+5. **Render Live URL:** [Paste your actual public Render URL here]
+
+### Outcome
+Successfully implemented CI/CD automation, Docker image publishing, PostgreSQL configuration, and live deployment.
